@@ -1,0 +1,60 @@
+# Finder and per-user Xcode data
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.xcodeproj/project.xcworkspace/
+
+# Local builds, results and exports
+DerivedData/
+[Bb]uild/
+.build/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.xcresult/
+*.xctest/
+*.dmg
+*.pkg
+*.zip
+*.log
+*.mp4
+*.mov
+*.pdf
+!docs/Figures.pdf
+!ExtractInteractTests/Fixtures/ViewerPages.pdf
+
+# Local configuration and credentials
+.env
+.env.*
+*.local.xcconfig
+*.p12
+*.p8
+*.key
+*.pem
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# Private review material
+/Audit/
+/Checks/
+/Launch-Drafts/
+/AGENTS.md
+/.agents/
+/.codex/
+
+# Packaging and local reports
+*.tar.gz
+*.tar
+*.dmg.sha256
+xcuserdata/
+*.xcconfig.local
+*.keychain*
+*.entitlements.local
+/Downloads/
+/Verified-Previews/
+/Review.html
+/Upload.html
+/Safety.md

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="cSky" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#00D2FF"/>
+      <stop offset="52%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="cWave1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="cWave2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="cOrb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#FF6B35"/>
+    </linearGradient>
+    <clipPath id="cArtClip">
+      <rect x="416" y="264" width="376" height="316" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g transform="rotate(3.5 604 422)" clip-path="url(#cArtClip)">
+    <rect x="416" y="264" width="376" height="316" fill="url(#cSky)"/>
+    <circle cx="700" cy="344" r="44" fill="url(#cOrb)"/>
+    <circle cx="700" cy="344" r="64" fill="#FFD166" opacity="0.22"/>
+    <path d="M 406 588 L 406 456 Q 502 364 598 432 T 802 404 L 802 588 Z"
+          fill="url(#cWave1)" opacity="0.92"/>
+    <path d="M 406 588 L 406 498 Q 512 416 614 476 T 802 448 L 802 588 Z"
+          fill="url(#cWave2)"/>
+    <!-- Crisp scientific plot line + nodes -->
+    <path d="M 448 516 C 516 500, 540 388, 614 388 C 678 388, 706 344, 766 330"
+          fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.95"/>
+    <circle cx="614" cy="388" r="15" fill="#2563EB" stroke="#FFFFFF" stroke-width="9"/>
+    <circle cx="496" cy="486" r="13" fill="#059669" stroke="#FFFFFF" stroke-width="8"/>
+  </g>
+</svg>

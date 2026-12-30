@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="cPtrBody" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#273248"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="cPtrBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2EEFC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 4 Crisp Crop Selection Handles on Lifted Figure Card -->
+  <g transform="rotate(3.5 604 422)">
+    <rect x="372" y="220" width="34" height="34" rx="10" fill="#FFFFFF" stroke="#007AFF" stroke-width="8"/>
+    <rect x="802" y="220" width="34" height="34" rx="10" fill="#FFFFFF" stroke="#007AFF" stroke-width="8"/>
+    <rect x="372" y="590" width="34" height="34" rx="10" fill="#FFFFFF" stroke="#007AFF" stroke-width="8"/>
+    <rect x="802" y="590" width="34" height="34" rx="10" fill="#FFFFFF" stroke="#007AFF" stroke-width="8"/>
+  </g>
+
+  <!-- Crisp Pointer Cursor touching center-right of bottom-right handle (812, 628) -->
+  <g transform="translate(812, 628) scale(0.68)">
+    <path d="M -14 -22
+             A 10 10 0 0 0 -24 -12
+             L -24 236
+             A 10 10 0 0 0 -7 243
+             L 52 184
+             L 94 278
+             A 14 14 0 0 0 112 284
+             L 146 269
+             A 14 14 0 0 0 152 251
+             L 111 160
+             L 190 160
+             A 10 10 0 0 0 197 143
+             Z"
+          fill="url(#cPtrBorder)"/>
+    <path d="M -8 2
+             L -8 214
+             L 49 157
+             L 99 267
+             L 132 252
+             L 83 142
+             L 166 142
+             Z"
+          fill="url(#cPtrBody)"/>
+  </g>
+</svg>

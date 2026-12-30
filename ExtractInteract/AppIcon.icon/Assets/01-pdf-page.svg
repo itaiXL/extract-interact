@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="cPaper" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7EFFD"/>
+    </linearGradient>
+    <linearGradient id="cFold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C9DAF5"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="cSlot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D5E5FD"/>
+      <stop offset="100%" stop-color="#BED6FA"/>
+    </linearGradient>
+    <linearGradient id="cPdfTag" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF4757"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="rotate(-4 355 510)">
+    <!-- PDF Sheet (x: 124..588, y: 154..858) -->
+    <path d="M 164 154
+             H 476
+             L 588 266
+             V 818
+             A 40 40 0 0 1 548 858
+             H 164
+             A 40 40 0 0 1 124 818
+             V 194
+             A 40 40 0 0 1 164 154 Z"
+          fill="url(#cPaper)"/>
+
+    <!-- Dog-ear Fold -->
+    <path d="M 476 154 V 236 A 30 30 0 0 0 506 266 H 588 Z" fill="url(#cFold)"/>
+
+    <!-- Crimson PDF Header Accent Pill -->
+    <rect x="174" y="210" width="114" height="28" rx="14" fill="url(#cPdfTag)"/>
+
+    <!-- Document Text Lines Above Cavity -->
+    <rect x="174" y="268" width="256" height="22" rx="11" fill="#8EA7CF" opacity="0.65"/>
+    <rect x="174" y="310" width="194" height="22" rx="11" fill="#A5B9D8" opacity="0.54"/>
+
+    <!-- Empty Dashed Extraction Cavity -->
+    <rect x="174" y="404" width="362" height="300" rx="28"
+          fill="url(#cSlot)"
+          stroke="#3B82F6" stroke-width="9" stroke-dasharray="22 15"/>
+
+    <!-- Subtle Upward-Right Lift Arrow tucked inside lower-left of cavity -->
+    <path d="M 260 622 L 350 532 M 290 532 H 350 V 592"
+          stroke="#2563EB" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.45"/>
+
+    <!-- Bottom Text Lines -->
+    <rect x="174" y="746" width="334" height="20" rx="10" fill="#8EA7CF" opacity="0.60"/>
+    <rect x="174" y="786" width="228" height="20" rx="10" fill="#A5B9D8" opacity="0.50"/>
+  </g>
+</svg>

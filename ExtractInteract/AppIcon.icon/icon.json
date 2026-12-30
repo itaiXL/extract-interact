@@ -1,0 +1,114 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.12549,0.47843,0.98039,1.00000",
+      "srgb:0.06275,0.19216,0.54902,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "stop": {
+        "x": 0.5,
+        "y": 1.0
+      }
+    }
+  },
+  "fill-specializations": [
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "srgb:0.13333,0.17255,0.28627,1.00000",
+          "srgb:0.06275,0.08235,0.14902,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "stop": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Interact Handles and Cursor",
+      "lighting": "individual",
+      "layers": [
+        {
+          "name": "interact-controls",
+          "image-name": "04-interact-cursor.svg",
+          "glass": false
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "specular": true
+    },
+    {
+      "name": "Figure Artwork",
+      "lighting": "combined",
+      "layers": [
+        {
+          "name": "figure-art",
+          "image-name": "03-figure-art.svg",
+          "glass": false
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.22
+      },
+      "specular": false
+    },
+    {
+      "name": "Glass Figure Card",
+      "lighting": "individual",
+      "layers": [
+        {
+          "name": "figure-bezel",
+          "image-name": "02-figure-bezel.svg",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.65
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.36
+      }
+    },
+    {
+      "name": "PDF Page",
+      "lighting": "individual",
+      "layers": [
+        {
+          "name": "pdf-page",
+          "image-name": "01-pdf-page.svg",
+          "glass": false
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.45
+      },
+      "specular": true
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}
