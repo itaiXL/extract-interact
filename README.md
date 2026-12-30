@@ -4,7 +4,7 @@
 
 [Download for Mac · 1.1 preview (.dmg)](https://github.com/itaiXL/extract-interact/releases/download/v1.1.0-rc.1/Extract-Interact-1.1-universal.dmg) · [Build from source](#build-from-source) · [Release notes](CHANGELOG.md) · [Report a bug](https://github.com/itaiXL/extract-interact/issues/new?template=bug-report.md)
 
-macOS 14 or later · Apple silicon and Intel · Swift and PDFKit · [@itaiXL](https://github.com/itaiXL)
+macOS 14 or later · Apple silicon and Intel · Swift and PDFKit · [itaiXL](https://github.com/itaiXL)
 
 ## One slide, two ways to copy
 
@@ -59,8 +59,8 @@ The 1.1 preview was built with Xcode 27.3. The app targets macOS 14 and later.
 
 ## License
 
-The source is available under [Apache License 2.0 with Commons Clause v1.0](LICENSE). You can read, build, modify and share the code under those terms. Keep the combined license and required notices with copies.
+The [Apache License 2.0 and Commons Clause v1.0](LICENSE) apply together to the source code and the Mac app. You can read, build, modify and share the code under these terms. When sharing copies, include the combined license and all required notices.
 
 The Commons Clause restricts selling the app, including a renamed copy, and charging for products or services whose value comes entirely or substantially from the app’s functionality. It allows some commercial uses, such as using the app at work.
 
-© 2026 @itaiXL
+© 2026 itaiXL

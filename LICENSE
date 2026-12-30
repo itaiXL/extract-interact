@@ -1,8 +1,10 @@
 Extract & Interact
-Copyright © 2026 @itaiXL
+Copyright 2026 itaiXL
 
 Apache License, Version 2.0 with Commons Clause License Condition v1.0
-The following condition applies to the Apache License reproduced below.
+
+Both terms apply together to the source code and the app. The Commons
+Clause limits the rights granted by the Apache License as set out below.
 
 “Commons Clause” License Condition v1.0
 
@@ -14,7 +16,7 @@ For purposes of the foregoing, “Sell” means practicing any or all of the rig
 
 Software: Extract & Interact
 License: Apache License, Version 2.0
-Licensor: @itaiXL
+Licensor: itaiXL
 
                                  Apache License
                            Version 2.0, January 2004
@@ -193,22 +195,17 @@ Licensor: @itaiXL
 
    END OF TERMS AND CONDITIONS
 
-   APPENDIX: How to apply the Apache License to your work.
+   APPENDIX: Example notice for Extract & Interact
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
+   Include the full Commons Clause notice above with any license notice
+   or attribution required by the Apache License.
 
-   Copyright [yyyy] [name of copyright owner]
+   Copyright 2026 itaiXL
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+   Licensed under the Apache License, Version 2.0 (the "License"),
+   subject to the Commons Clause License Condition v1.0. You may use
+   this file only in compliance with both. See the accompanying license
+   file for the combined terms. The Apache License is also available at
 
        https://www.apache.org/licenses/LICENSE-2.0
 
