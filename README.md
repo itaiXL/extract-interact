@@ -63,28 +63,35 @@ A full embedded image can include pixels outside the visible crop. Inspect the r
 
 ## Build from source
 
-The 1.1 preview was built with Xcode 27.3. The app targets macOS 14 and later. **Choose Release for cross-app paste.** Debug uses a private clipboard for testing.
+Open [ExtractInteract.xcworkspace](ExtractInteract.xcworkspace) at the repository root. Both projects use the [shared Swift sources](Shared), so keep the folders together.
 
-1. Clone this repository or download and unzip the source archive from [Releases](https://github.com/itaiXL/extract-interact/releases/tag/v1.1.0-rc.1).
-2. Open [ExtractInteract.xcodeproj](ExtractInteract.xcodeproj) in Xcode. Select the **ExtractInteract** scheme and **My Mac**.
-3. Choose **Product → Scheme → Edit Scheme → Run → Info**. Set **Build Configuration** to **Release**.
-4. Choose **Product → Run**. The project uses local signing and has no external package dependencies.
+| Platform | Xcode scheme | Destination |
+| --- | --- | --- |
+| [macOS 14 or later](macOS) | **ExtractInteract** | My Mac |
+| [iPadOS 17 or later](iPadOS/README.md) | **ExtractInteractPad** | iPad or iPad simulator |
+
+**Mac.** Debug uses a private clipboard for testing. For manual cross-app paste, choose **Product → Scheme → Edit Scheme → Run → Info**, set **Build Configuration** to **Release** and choose **Product → Run**. The 1.1 preview was built with Xcode 27.3. Its source archive contains the original standalone Mac project.
+
+**iPad.** This native preview is in development. See [iPad setup and sample exercises](iPadOS/README.md) for signing, Discover and drag-and-drop.
 
 ## Explore the code
 
 | Start with | What it does |
 | --- | --- |
-| [NativePDFExtractor.swift](ExtractInteract/Services/NativePDFExtractor.swift) | Finds pictures and prepares clipboard formats |
-| [FigureVectorExport.swift](ExtractInteract/Services/FigureVectorExport.swift) | Exports supported figures as vector artwork |
-| [PDFAnnotationEngine.swift](ExtractInteract/Services/PDFAnnotationEngine.swift) | Creates and edits annotations |
-| [PDFDocumentSaver.swift](ExtractInteract/Services/PDFDocumentSaver.swift) | Writes changes to disk |
-| [RegressionCopyTests.swift](ExtractInteractTests/RegressionCopyTests.swift) | Checks what a copy includes and what it leaves out |
+| [Shared](Shared) | Figure geometry, image processing and app icon artwork for both platforms |
+| [iPad reader](iPadOS/App/Reader) | SwiftUI menus, PDFKit pages and drag gestures |
+| [iPad core](iPadOS/Core) | Figure discovery, image export and PDF reading |
+| [NativePDFExtractor.swift](macOS/ExtractInteract/Services/NativePDFExtractor.swift) | Finds pictures and prepares clipboard formats |
+| [FigureVectorExport.swift](macOS/ExtractInteract/Services/FigureVectorExport.swift) | Exports supported figures as vector artwork |
+| [PDFAnnotationEngine.swift](macOS/ExtractInteract/Services/PDFAnnotationEngine.swift) | Creates and edits annotations |
+| [PDFDocumentSaver.swift](macOS/ExtractInteract/Services/PDFDocumentSaver.swift) | Writes changes to disk |
+| [RegressionCopyTests.swift](macOS/ExtractInteractTests/RegressionCopyTests.swift) | Checks what a copy includes and what it leaves out |
 
 [Browse issues](https://github.com/itaiXL/extract-interact/issues), [report a bug](https://github.com/itaiXL/extract-interact/issues/new?template=bug-report.md) or [contribute a change](CONTRIBUTING.md). Reports are public. Please use the practice PDF or a made-up example and leave out private documents and identifying screenshots.
 
 ## License
 
-The [Apache License 2.0 and Commons Clause v1.0](LICENSE) apply together to the source code and the Mac app. You can read, build, modify and share the code under these terms. When sharing copies, include the combined license and all required notices.
+The [Apache License 2.0 and Commons Clause v1.0](LICENSE) apply together to the source code and both the Mac and iPad apps. You can read, build, modify and share the code under these terms. When sharing copies, include the combined license and all required notices.
 
 The Commons Clause restricts selling the app, including a renamed copy, and charging for products or services whose value comes entirely or substantially from the app’s functionality. It allows some commercial uses, such as using the app at work.
 

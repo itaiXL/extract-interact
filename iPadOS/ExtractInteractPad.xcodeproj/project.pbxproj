@@ -1,0 +1,171 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 77;
+    objects = {
+        A00000000000000000000001 /* Project */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = 1;
+                LastSwiftUpdateCheck = 2700;
+                LastUpgradeCheck = 2700;
+            };
+            buildConfigurationList = A00000000000000000000010;
+            developmentRegion = en;
+            knownRegions = (en, Base);
+            mainGroup = A00000000000000000000002;
+            preferredProjectObjectVersion = 77;
+            productRefGroup = A00000000000000000000005;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A00000000000000000000007 /* ExtractInteractPad */);
+        };
+        A00000000000000000000002 = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000003 /* App */,
+                A00000000000000000000004 /* Core */,
+                A00000000000000000000020 /* Shared */,
+                A00000000000000000000021 /* Tests */,
+                A00000000000000000000022 /* Samples */,
+                A0000000000000000000000C /* LICENSE */,
+                A00000000000000000000005 /* Products */,
+            );
+            sourceTree = "<group>";
+        };
+        A00000000000000000000003 /* App */ = {
+            isa = PBXFileSystemSynchronizedRootGroup;
+            exceptions = (A0000000000000000000000B);
+            path = App;
+            sourceTree = "<group>";
+        };
+        A0000000000000000000000B = {
+            isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+            membershipExceptions = (Settings.xcconfig);
+            target = A00000000000000000000007;
+        };
+        A00000000000000000000004 /* Core */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Core; sourceTree = "<group>"; };
+        A00000000000000000000020 /* Shared */ = {isa = PBXFileSystemSynchronizedRootGroup; path = "../Shared"; sourceTree = "<group>"; };
+        A00000000000000000000021 /* Tests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Tests; sourceTree = "<group>"; };
+        A00000000000000000000022 /* Samples */ = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000023 /* Figures.pdf */,
+                A00000000000000000000024 /* Night Sky.pdf */,
+                A00000000000000000000025 /* Volcano.pdf */,
+            );
+            name = Samples;
+            path = "../docs";
+            sourceTree = "<group>";
+        };
+        A00000000000000000000023 /* Figures.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Figures.pdf; sourceTree = "<group>"; };
+        A00000000000000000000024 /* Night Sky.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Night Sky.pdf"; sourceTree = "<group>"; };
+        A00000000000000000000025 /* Volcano.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Volcano.pdf; sourceTree = "<group>"; };
+        A00000000000000000000005 /* Products */ = {
+            isa = PBXGroup;
+            children = (A00000000000000000000006 /* ExtractInteractPad.app */);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        A00000000000000000000006 /* ExtractInteractPad.app */ = {
+            isa = PBXFileReference;
+            explicitFileType = wrapper.application;
+            includeInIndex = 0;
+            path = ExtractInteractPad.app;
+            sourceTree = BUILT_PRODUCTS_DIR;
+        };
+        A00000000000000000000007 /* ExtractInteractPad */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A00000000000000000000011;
+            buildPhases = (
+                A00000000000000000000008 /* Sources */,
+                A00000000000000000000009 /* Frameworks */,
+                A0000000000000000000000A /* Resources */,
+            );
+            buildRules = ();
+            dependencies = ();
+            fileSystemSynchronizedGroups = (
+                A00000000000000000000003 /* App */,
+                A00000000000000000000004 /* Core */,
+                A00000000000000000000020 /* Shared */,
+            );
+            name = ExtractInteractPad;
+            productName = ExtractInteractPad;
+            productReference = A00000000000000000000006;
+            productType = "com.apple.product-type.application";
+        };
+        A00000000000000000000008 /* Sources */ = {isa = PBXSourcesBuildPhase; files = (); };
+        A00000000000000000000009 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; files = (); };
+        A0000000000000000000000A /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            files = (
+                A0000000000000000000000D /* LICENSE in Resources */,
+                A00000000000000000000026 /* Figures.pdf in Resources */,
+                A00000000000000000000027 /* Night Sky.pdf in Resources */,
+                A00000000000000000000028 /* Volcano.pdf in Resources */,
+            );
+        };
+        A00000000000000000000026 /* Figures.pdf in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000023 /* Figures.pdf */; };
+        A00000000000000000000027 /* Night Sky.pdf in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000024 /* Night Sky.pdf */; };
+        A00000000000000000000028 /* Volcano.pdf in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000025 /* Volcano.pdf */; };
+        A0000000000000000000000C /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE; path = "../LICENSE"; sourceTree = "<group>"; };
+        A0000000000000000000000D /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000C /* LICENSE */; };
+        A00000000000000000000010 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A00000000000000000000012, A00000000000000000000013);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A00000000000000000000011 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A00000000000000000000014, A00000000000000000000015);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A00000000000000000000012 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                GCC_OPTIMIZATION_LEVEL = 0;
+                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                SDKROOT = iphoneos;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                SWIFT_VERSION = 6.0;
+            };
+            name = Debug;
+        };
+        A00000000000000000000013 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                SDKROOT = iphoneos;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                SWIFT_VERSION = 6.0;
+                VALIDATE_PRODUCT = YES;
+            };
+            name = Release;
+        };
+        A00000000000000000000014 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReferenceAnchor = A00000000000000000000003;
+            baseConfigurationReferenceRelativePath = Settings.xcconfig;
+            buildSettings = {};
+            name = Debug;
+        };
+        A00000000000000000000015 /* Release */ = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReferenceAnchor = A00000000000000000000003;
+            baseConfigurationReferenceRelativePath = Settings.xcconfig;
+            buildSettings = {};
+            name = Release;
+        };
+    };
+    rootObject = A00000000000000000000001;
+}

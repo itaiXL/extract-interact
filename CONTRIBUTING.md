@@ -1,6 +1,6 @@
 # Contributing to Extract & Interact
 
-Start with the [two-page sample](docs/Figures.pdf). In a report, include your macOS version, build configuration, steps, expected result and actual result. Use synthetic material you are free to share. Leave private PDFs, credentials and personal document details out of reports and commits.
+Start with the [two-page sample](docs/Figures.pdf). In a report, include your macOS or iPadOS version, build configuration, steps, expected result and actual result. Use synthetic material you are free to share. Leave private PDFs, credentials and personal document details out of reports and commits.
 
 ## Before you contribute
 
@@ -10,7 +10,11 @@ For public issues or pull requests, use a GitHub no-reply address if you want to
 
 ## Working in Xcode
 
-Use the shared ExtractInteract scheme on My Mac. The app and test targets use synchronized folders. Keep the app sandbox enabled. Do not commit personal team IDs, provisioning profiles or per-user scheme state.
+Open [ExtractInteract.xcworkspace](ExtractInteract.xcworkspace). Both apps compile the Swift files in [Shared](Shared). For a change there, build both schemes and run the [iPad core checks](iPadOS/README.md#core-checks) alongside the relevant Mac tests. Keep platform-specific code in [macOS](macOS) or [iPadOS](iPadOS).
+
+### Mac tests
+
+Use the ExtractInteract scheme on My Mac. The app and test targets use synchronized folders. Keep the app sandbox enabled. Do not commit personal team IDs, provisioning profiles or per-user scheme state.
 
 Open the Test navigator in Xcode. Try **RegressionCopyTests** with the default Debug configuration first. For your change, run the affected tests and check a nearby behavior that should stay unchanged.
 

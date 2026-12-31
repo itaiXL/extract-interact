@@ -33,6 +33,11 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		E10000000000000000000011 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "../Shared";
+			sourceTree = "<group>";
+		};
 		E10000000000000000000010 /* ExtractInteract */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -66,6 +71,7 @@
 			isa = PBXGroup;
 			children = (
 				E10000000000000000000010 /* ExtractInteract */,
+				E10000000000000000000011 /* Shared */,
 				E100000000000002000000A2 /* ExtractInteractTests */,
 				E00000000000000000000020 /* Products */,
 			);
@@ -97,6 +103,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				E10000000000000000000010 /* ExtractInteract */,
+				E10000000000000000000011 /* Shared */,
 			);
 			name = ExtractInteract;
 			productName = ExtractInteract;
